@@ -1,0 +1,77 @@
+First
+Last
+Middle
+	First = 0
+	Last = Length - 1
+	Middle = (First + Last)/2
+
+//Binary Search
+#include<iostream.h>
+#include<conio.h>
+#define max 25
+void binary(int a[max],int first,int last,int s)
+{
+int middle=(first+last)/2;
+if(a[middle]==s)
+cout<<"\nThe Element found at the Position : "<<middle;
+else if(first==last)
+cout<<"\nThe Element not found in the Array";
+else if(a[middle]<s)
+{
+first=middle+1;
+binary(a,first,last,s);
+}
+else
+{
+last=middle-1;
+binary(a,first,last,s);
+}
+}
+void main()
+{
+int a[max],n,s,i,j;
+clrscr();
+cout<<"\nEnter the Size of the Array :";
+cin>>n;
+if(n<=max)
+{
+cout<<"\nEnter the Array Elements :\n";
+for(i=0;i<n;i++)
+{
+cin>>a[i];
+}
+cout<<"\nThe Entered Array is : \n";
+for(i=0;i<n;i++)
+{
+cout<<a[i]<<" ";
+}
+cout<<"\nPress any key to Sort the Array .....";
+getch();
+clrscr();
+int temp;
+for(i=0;i<n;i++)
+{
+	for(j=i+1;j<n;j++)
+	{
+		if(a[i]>a[j])
+		{
+		temp=a[i];
+		a[i]=a[j];
+		a[j]=temp;
+		}
+	}
+}
+cout<<"\nThe Sorted Array is :\n";
+for(i=0;i<n;i++)
+{
+cout<<a[i]<<" ";
+}
+cout<<"\nEnter the Element to be Searched : ";
+cin>>s;
+int first=0,last=n-1;
+binary(a,first,last,s);
+}
+else
+cout<<"\nINvalid Size";
+getch();
+}

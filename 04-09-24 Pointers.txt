@@ -1,0 +1,24 @@
+Types of Variables:
+	Local Variable (Private)	- Visibility - Only within the block that it has been declared
+	Global Variable (Public)	- Visibility	- Can be accessed from anywhere within the program
+
+Types of Variable Declaration:
+	auto	- Default declaration
+	static	- Withholds the last obtained value until the program gets restarted
+	const	- Constant - Once initialized the value cant be modified
+
+Pointer:
+	- Direct Addressing Mode
+	- Represented using Asterisk (*)
+	- Pointer Variables accepts only Memory Address as Input
+	- It takes Memory Address as Input and returns the Value in that Memory Address as output
+	- It is applied when the Memory Address is known and the Value is Unknown
+
+Pointer Arithmetic:
+	Pointer Increment	- Points to the Next Memory Address
+	Pointer Decrement	- Points to the Previous Memory Address
+		Here increment and decrement is based on the data type of the pointer variable
+
+Operations in Pointers:
+	Pointer Array
+	Pointer with Functions	- Call by Reference

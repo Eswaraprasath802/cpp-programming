@@ -1,0 +1,39 @@
+Multi Dimensional Array:
+	- More the one subset
+
+Matrix Operations:
+	Addition		
+	Subtraction
+	Multiplication
+
+Matrix Addition:
+	- Adding the corresponding position elements together
+	- All the three matrix should be in the same order	
+	- ex: a[2][3]
+		b should be of [2][3]
+			c should of [2][3]
+	c[2][3]=a[2][3]+b[2][3]
+		2 - Rows
+		3 - Columns
+
+Matrix Subtraction:
+	- Subtracting from the corresponding position elements 
+	- All the three matrix should be in the same order	
+	- ex: a[2][3]
+		b should be of [2][3]
+			c should of [2][3]
+	c[2][3]=a[2][3]-b[2][3]
+		2 - Rows
+		3 - Columns
+
+Matrix Multiplication:
+	- Row * Column
+	- Column of the First Matrix and Row of the Second Matrix must be same
+	- Resultant Matrix will be the Row of the First Matrix and Column of the Second Matrix
+	- Ex: c[2][4]=a[2][3]*b[3][4]
+	- Three loops required
+	- Limits of the loops
+		First Loop		- Row		= Row of the First Matrix
+		Second Loop	- Column		= Column of the Second Matrix
+		Third Loop	- Operations	= Column of First Matrix (or)
+						Row of the Second Matrix

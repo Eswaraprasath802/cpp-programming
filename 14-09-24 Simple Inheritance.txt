@@ -1,0 +1,71 @@
+Inheritance:
+	Acquiring the properties of the base class by the derived class
+Types: (Based on Base Class)
+	Simple or Single
+	Multiple	
+	Multilevel
+	Hierarchical
+	Hybrid
+
+Base Class
+	Direct Base Class		- Only as a Base Class
+	Intermediate Base Class	- Drived Class + Base Class
+Derived Class
+	Direct Derived Class		- Directly from the Direct Base Class
+	Derived Class		- From the Intermediate Base Class
+
+Simple or Single Inheritance:
+	Only one Direct Derived Class from a Single Direct Base Class
+
+//Inheritance - Simple or Single Inheritance
+#include<iostream.h>
+#include<conio.h>
+class Theory
+{
+protected:
+float tm;
+public:
+Theory(float a)
+{
+tm=a;
+}
+};
+class Internal : public Theory
+{
+float att,dis,asg,itm;
+public:
+Internal(float a,float b,float c,float d,float e) : Theory(a)
+{
+att=b;
+dis=c;
+asg=d;
+itm=e;
+}
+void result()
+{
+tm=tm * (60.0/100.0);
+float im=((att+dis+asg+itm)/4)*0.4;
+int total=tm+im;
+cout<<"\nMark = "<<total;
+cout<<"\nTheory mark = "<<tm;
+cout<<"\nInternal Mark = "<<im;
+}
+};
+void main()
+{
+clrscr();
+float a,b,c,d,e;
+cout<<"\nEnter the Theory mark : ";
+cin>>a;
+cout<<"\nEnter the Attendance Mark : ";
+cin>>b;
+cout<<"\nEnter the Discipline Mark : ";
+cin>>c;
+cout<<"\nEnter the Assignment mark : ";
+cin>>d;
+cout<<"\nEnter the Internal Test mark : ";
+cin>>e;
+Internal ob(a,b,c,d,e);
+ob.result();
+getch();
+}

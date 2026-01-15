@@ -1,0 +1,118 @@
+To seprate the Odd, Even and Prime Numbers from an Array
+#include<iostream.h>
+#include<conio.h>
+#define max 25
+void main()
+{
+int a[max],o[max],e[max],p[max],i,on=0,en=0,pn=0,count=0,n,j;
+clrscr();
+cout<<"\nEnter the Size of the Array : ";
+cin>>n;
+if(n<=max)
+{
+cout<<"\nEnter the Array Elements:\n";
+for(i=0;i<n;i++)
+{
+cin>>a[i];
+	//Checking for Even or Odd
+	if(a[i]%2==0)
+	{
+	e[en]=a[i];               //Appending in the Even Array
+	en++;
+	}
+	else
+	{
+	o[on]=a[i];              //Appending in the Odd Array
+	on++;
+	}
+//Checking for the Prime Number
+count=0;
+for(j=1;j<=a[i];j++)
+{
+	if(a[i]%j==0)
+	count++;
+}
+if(count==2)
+{
+p[pn]=a[i];                    	//Appending in the Prime Array
+pn++;
+}
+}
+cout<<"\nPress any key to process.......";
+getch();
+clrscr();
+cout<<"\nThe Entered Array is :\n";
+for(i=0;i<n;i++)
+{
+cout<<a[i]<<" ";
+}
+cout<<"\nCount = "<<n;
+cout<<"\nEven Array is :\n";
+for(i=0;i<en;i++)
+{
+cout<<e[i]<<" ";
+}
+cout<<"\nCount = "<<en;
+cout<<"\nOdd Array is :\n";
+for(i=0;i<on;i++)
+{
+cout<<o[i]<<" ";
+}
+cout<<"\nCount = "<<on;
+cout<<"\nPrime Array is :\n";
+for(i=0;i<pn;i++)
+{
+cout<<p[i]<<" ";
+}
+cout<<"\nCount = "<<pn;
+}
+else
+cout<<"\nInvalid Size";
+getch();
+}
+Sorting:
+	Arranging the elements of an array in the asscending or descending order
+
+//Sorting
+#include<iostream.h>
+#include<conio.h>
+#define max 25
+void main()
+{
+int a[max],n,i,j;
+clrscr();
+cout<<"\nEnter the Size of the Array :";
+cin>>n;
+if(n<=max)
+{
+cout<<"\nEnter the Array Elements :\n";
+for(i=0;i<n;i++)
+cin>>a[i];
+//Sorting
+int temp;
+for(i=0;i<n;i++)
+{
+for(j=i+1;j<n;j++)
+{
+if(a[i]>a[j])
+{
+temp=a[i];
+a[i]=a[j];
+a[j]=temp;
+}
+}
+}
+cout<<"\nThe Sorted Array is :\n";
+for(i=0;i<n;i++)
+cout<<a[i]<<" ";
+}
+else
+cout<<"\nInvalid Size";
+getch();
+}
+
+Searching:
+	Finnding the Occurance of the element
+	Types:
+	1.Sequencial or Linear Search
+	2.Binary Search

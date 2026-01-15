@@ -1,0 +1,106 @@
+OOPs Concepts:
+	Class
+	Object
+	Inheritance
+	Polymorphism	
+	Encapsulation
+
+Encapsulation:
+	Protection - by hiding the datas from other classes
+	Access Specifier (Default)
+		Private	- Only within the block / Class
+		Public	- Within the Program
+	Access Modifier (Altered or Modified)
+		Private
+		Protected
+		Public
+Variable Initialization:
+	- By Programmer	- using Assignment Operator
+	- By user		- using Input Function
+
+Initializing Class Variables:
+	- Will be initialized inside the class
+	- Can't be initialized directly
+	- Can be initialized in two ways
+		- Using Methods
+			Using Assignment Operator (Programmer)
+			Using Input Function (User)
+		- Using Constructors
+			Using Assignment Operator (Programmer)
+
+Using Method:
+//Initializing Class Variables using Methods
+#include<iostream.h>
+#include<conio.h>
+class Initialization
+{
+int a,b;
+//Initializing the Variables
+void setdata()
+{
+a=10;	//Using Assignment Operator (Programmer)
+cout<<"\nEnter the Value for b :";
+cin>>b;	//Using Input Function (User)
+}
+public:
+void sum()
+{
+setdata();
+cout<<"\nThe Sum is : "<<a+b;
+}
+};
+void main()
+{
+clrscr();
+Initialization ob;
+ob.sum();
+getch();
+}
+
+Constructor:
+	- Building Block of the Program
+	- Should have same name as the Class Name
+	- It is a Special type of function
+	- It doesn't have any return type
+	- Should be always public
+	- Class Variables are initialized using Assignment Operator
+	- Gets invoked automatically when an object is created for a class
+	- Types:
+		Empty or Default Constructor
+		Parameterized or Value added Constructor
+		Copy Constructor
+		
+//Initializing Class Variables using Methods
+#include<iostream.h>
+#include<conio.h>
+class Initialization
+{
+int a,b;
+//Initializing the Variables
+public:
+Initialization()	//Empty or Default Constructor
+{
+}
+Initialization(int x,int y)	//Parameterized or Value added Constructor
+{
+a=x;
+b=y;
+}
+void sum()
+{
+cout<<"\nThe Sum is : "<<a+b;
+}
+};
+void main()
+{
+clrscr();
+int x,y;
+cout<<"\nEnter the value for x :";
+cin>>x;
+cout<<"\nEnter the value for y :";
+cin>>y;
+Initialization ob;
+Initialization ob1(x,y);
+ob1.sum();
+getch();
+}

@@ -1,0 +1,52 @@
+Virtual Function:
+	Same method name with same parameter type can be used maximum of two times.
+	As a Virtual Method in Base Class
+	As a Normal Method in Derived Class
+
+//Program to Demonstrate Virtual Function
+#include<iostream.h>
+#include<conio.h>
+class Base
+{
+public:
+virtual void display()
+{
+cout<<"\nBase Class Display Function";
+}
+void show()
+{
+cout<<"\nBase Class Show Function";
+}
+};
+class Derived : public Base
+{
+public:
+void display()
+{
+cout<<"\nDerived Class Display Function";
+}
+void show()
+{
+cout<<"\nDerived Class Show Function";
+}
+};
+void main()
+{
+clrscr();
+Base b;
+Derived d;
+Base *ptr;
+ptr=&b;
+ptr->display();
+ptr->show();
+ptr=&d;
+ptr->display();
+ptr->show();
+getch();
+}
+
+
+Exception Handling:
+	Handling the unexpected errors
+	Try catch block
+

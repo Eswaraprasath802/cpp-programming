@@ -1,0 +1,39 @@
+C++:
+	- Programming Language
+	- High Level Programming Language
+	- Compiler Based Language
+	- Object Oriented Programming Language
+	- Father of C++ is Bajerne Stroustrup
+	- Founded in Late 1980's (1989)
+	- Initially named as C with Classes
+	- Extension .cpp
+
+Description		C			C++
+
+Header File		stdio.h			iostream.h
+
+Extension			.c			.cpp
+
+Input Function		scanf()			cin>>
+Output Function		printf()			cout<<
+
+Format Specifier		Explicit			Implicit
+
+Type Casting		Manual			Automatic
+
+//C++ Program for sum of two numbers
+#include<iostream.h>
+#include<conio.h>
+void main()
+{
+clrscr();
+cout<<"\nEnter the Value for a :";
+int a;
+cin>>a;
+cout<<"\nEnter the Value for b :";
+int b;
+cin>>b;
+int c=a+b;
+cout<<"\nThe sum of "<<a<<" and "<<b<<" : "<<c;
+getch();
+}

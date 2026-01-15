@@ -1,0 +1,96 @@
+Operator Overloading:
+	Unary Operator Overloading
+	Binary Operator Overloading
+
+Unary Operator Overloading:
+	Unary Plus (+)
+	Unary Minus(-)
+
+//Program to Demonstrate the Operator Overloading - Unary Operator
+#include<iostream.h>
+#include<conio.h>
+class Overloading
+{
+int a,b;
+public:
+Overloading(int x, int y)
+{
+a=x;
+b=y;
+}
+void display()
+{
+cout<<"\na = "<<a;
+cout<<"\nb = "<<b;
+}
+void operator -()	//Unary Minus Operator Overloading
+{
+a=-a;
+b=-b;
+}
+};
+void main()
+{
+clrscr();
+int x,y;
+cout<<"\nEnter two values :\n";
+cin>>x>>y;
+Overloading uo(x,y);
+uo.display();
+-uo;
+cout<<"\n\nAfter Unary Operator Overloading:";
+uo.display();
+getch();
+}
+
+
+Binary Operator Overloading:
+	
+//Program to Demonstrate Binary Operator Overloading
+#include<iostream.h>
+#include<conio.h>
+class Binary
+{
+float a,b;
+public:
+Binary(float real, float imaginary)
+{
+a=real;
+b=imaginary;
+}
+Binary()
+{
+}
+Binary operator +(Binary B2)
+{
+Binary B3;
+B3.a=a+B2.a;
+B3.b=b+B2.b;
+return(B3);
+}
+void display()
+{
+cout<<"\na = "<<a<<"\tMemory Address = "<<&a;
+cout<<"\nb = "<<b<<"\tMemory Address = "<<&b;
+}
+};
+void main()
+{
+float x1,x2,y1,y2;
+clrscr();
+cout<<"\nEnter the Values for x1 and y1 :\n";
+cin>>x1>>y1;
+cout<<"\nEnter the Values for x2 and y2 :\n";
+cin>>x2>>y2;
+Binary b1,b2,b3;
+b1=Binary(x1,y1);
+cout<<"\nThe Values of the Object b1 are:";
+b1.display();
+b2=Binary(x2,y2);
+cout<<"\nThe Values of the Object b2 are:";
+b2.display();
+b3=b1+b2;		//Overloading the Objects
+cout<<"\nThe Values of the Object b3 are:";
+b3.display();
+getch();
+}

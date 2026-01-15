@@ -1,0 +1,95 @@
+OOPs Concepts:
+	Class
+	Object
+	Inheritance
+	Polymorphism
+	Encapsulation
+
+Polymorphism:
+	Poly + Morphism
+
+Poly	- Many
+Morphism	- Functions
+
+	Classified as
+		Method Overloading
+		Operator Overloading
+			Unary Operator Overloading
+			Binary Operator Overloading
+
+Method Overloading:
+	- Same method name can be used for more than one time but with different parameters types.
+
+int a,b,c,d;
+float x,y;
+		add(a,b);		add(int,int);	Accepted
+		add(a,b,c);		add(int,int,int);	Accepted
+		add(x,y);		add(float,float);	Accepted
+		add(a,b,c,d);	add(int,int,int,int);	Accepted
+		add(a,x);		add(int,float);	Accepted
+		add(y,b);		add(float,int);	Accepted
+		add(c,d);		add(int,int);	Not Accepted
+
+//Polymorphism - Method Overloading
+#include<iostream.h>
+#include<conio.h>
+class method_overloading
+{
+int a,b,c,d;
+float x,y;
+public:
+method_overloading(int m,int n,int o,int p,float r,float s)
+{
+a=m;
+b=n;
+c=o;
+d=p;
+x=r;
+y=s;
+}
+void add(int a,int b)
+{
+cout<<"\nThe Sum is : "<<a+b;
+}
+void add(int a,int b,int c)
+{
+cout<<"\nThe Sum is : "<<a+b+c;
+}
+void add(int a,int b,int c,int d)
+{
+cout<<"\nThe Sum is : "<<a+b+c+d;
+}
+void add(float x,float y)
+{
+cout<<"\nThe Sum is : "<<x+y;
+}
+void add(int a,float x)
+{
+cout<<"\nThe Sum is : "<<a+x;
+}
+void add(float y,int b)
+{
+cout<<"\nThe Sum is : "<<y+b;
+}
+};
+void main()
+{
+clrscr();
+int a1,a2,a3,a4;
+float b1,b2;
+cout<<"\nEnter four values :\n";
+cin>>a1>>a2>>a3>>a4;
+cout<<"\nEnter two decimal values :\n";
+cin>>b1>>b2;
+method_overloading ob(a1,a2,a3,a4,b1,b2);
+ob.add(a1,a2);
+ob.add(a1,a2,a3);
+ob.add(a1,a2,a3,a4);
+ob.add(b1,b2);
+ob.add(a1,b1);
+ob.add(b1,a1);
+ob.add(a3,a4);
+ob.add(a2,a4);
+getch();
+}
+

@@ -1,0 +1,23 @@
+Function:
+	- Specific Task
+	- Function should(may or maynot) return a value
+	- Function = Function Call + Function Definition
+	- Function Call	- What to do?	- Inside the Main Function
+	- Function Definition	- How to do? 	- Outside the Main Function
+
+Types:
+	Pre-Defined Functions	- Definitions are stored in the respective header files
+	User Defined Function	- Programmer have to give the description
+
+Categories of User Defined Function:
+
+1.Function With Argument and With Return Value		c=add(a,b);
+2.Function With Argument and Without Return Value		add(a,b);
+3.Function Without Argument and With Return Value		c=add();
+4.Function Without Argument and Without Return Value	add();
+
+Argument		- Input
+Return Value	- Output
+
+With		- Inside the Mainfunction
+Without		- Outside the Mainfunction or Within the Function Definition

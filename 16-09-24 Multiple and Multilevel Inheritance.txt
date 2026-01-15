@@ -1,0 +1,136 @@
+Inheritance:
+Simple or Single
+Multiple
+Multilevel
+Hierarchical
+Hybrid
+
+Multiple Inheritance:
+	- Only one Direct Derived Class from more than one Direct Base Classes
+
+//Inheritance - Multiple Inheritance
+#include<iostream.h>
+#include<conio.h>
+class Theory		//Direct Base Class 1
+{
+protected:
+float tm;
+public:
+Theory(float a)
+{
+tm=a;
+}
+};
+class Internal		//Direct Base Class 2
+{
+protected:
+float att,dis,asg,itm;
+public:
+Internal(float b,float c,float d,float e)
+{
+att=b;
+dis=c;
+asg=d;
+itm=e;
+}
+};
+class Result : public Theory, public Internal	//Direct Derived Class
+{
+public:
+Result(float a,float b,float c,float d,float e):Theory(a),Internal(b,c,d,e)
+{
+}
+void result()
+{
+tm=tm * (60.0/100.0);
+float im=((att+dis+asg+itm)/4)*0.4;
+int total=tm+im;
+cout<<"\nMark = "<<total;
+cout<<"\nTheory mark = "<<tm;
+cout<<"\nInternal Mark = "<<im;
+}
+};
+void main()
+{
+clrscr();
+float a,b,c,d,e;
+cout<<"\nEnter the Theory mark : ";
+cin>>a;
+cout<<"\nEnter the Attendance Mark : ";
+cin>>b;
+cout<<"\nEnter the Discipline Mark : ";
+cin>>c;
+cout<<"\nEnter the Assignment mark : ";
+cin>>d;
+cout<<"\nEnter the Internal Test mark : ";
+cin>>e;
+Result ob(a,b,c,d,e);
+ob.result();
+getch();
+}
+
+Multilevel Inheritance:
+	- A derived class from a Single Direct Base Class (Inbetween there may be one or more than one 
+	intermediate base classes).
+
+
+//Inheritance - Multilevel Inheritance
+#include<iostream.h>
+#include<conio.h>
+class Theory		//Direct Base Class 1
+{
+protected:
+float tm;
+public:
+Theory(float a)
+{
+tm=a;
+}
+};
+class Internal :public Theory		//Intermediate Base Class
+{
+protected:
+float att,dis,asg,itm;
+public:
+Internal(float a,float b,float c,float d,float e):Theory(a)
+{
+att=b;
+dis=c;
+asg=d;
+itm=e;
+}
+};
+class Result : public Internal		//Derived Class
+{
+public:
+Result(float a,float b,float c,float d,float e):Internal(a,b,c,d,e)
+{
+}
+void result()
+{
+tm=tm * (60.0/100.0);
+float im=((att+dis+asg+itm)/4)*0.4;
+int total=tm+im;
+cout<<"\nMark = "<<total;
+cout<<"\nTheory mark = "<<tm;
+cout<<"\nInternal Mark = "<<im;
+}
+};
+void main()
+{
+clrscr();
+float a,b,c,d,e;
+cout<<"\nEnter the Theory mark : ";
+cin>>a;
+cout<<"\nEnter the Attendance Mark : ";
+cin>>b;
+cout<<"\nEnter the Discipline Mark : ";
+cin>>c;
+cout<<"\nEnter the Assignment mark : ";
+cin>>d;
+cout<<"\nEnter the Internal Test mark : ";
+cin>>e;
+Result ob(a,b,c,d,e);
+ob.result();
+getch();
+}

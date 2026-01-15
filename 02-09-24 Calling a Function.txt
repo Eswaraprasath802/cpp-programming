@@ -1,0 +1,23 @@
+Calling a Function:
+	Function Call should be inside the main function
+	A Function can be called using
+		Call by Value	or Pass by Value
+		Call by Reference	or Pass by Reference
+
+Call by Value				Call by Reference Value
+
+Duplication of the Values is Possible		Duplication of Memory Address is not possible, as
+					they are unique in nature
+
+Duplicated values are assigned with individual	As duplication is not possible, both the main function
+and unique memory address. The main function 	and sub function variables shares the common memory	
+and sub function variables don't share memory 	among them.
+among them.
+
+Any changes that are made in the values of		Any changes that are made in the values of variables
+variables of sub functions will never affect		of sub function will definitely affect the vales of
+the values of the variables of main function.		the variables of main function as they share the	
+					same memory among them.
+
+Ex: swap(a,b);				Ex: swap(&a,&b);
+

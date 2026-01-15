@@ -1,0 +1,22 @@
+Inheritance:
+	Acquiring or Inheriting the property of one class(Parent Class) by the another class(Child Class)
+	Represented using colon (:)
+	:: Scope Resolution Operator
+Parent	- Base Class
+Child	- Derived Class
+
+Base Class:
+	Direct Base Class		- Acts only as a Base Class
+	Intermediate Base Class	- Acts as Derived Class as well as a Base Class
+
+Derived Class:
+	Direct Derived Class		- Directly Derived from the Direct Base Class
+	Derived Class		- Derived from the Intermediate Base Class
+
+Types of Inheritance: (5)	- Based on the Base Class
+	Simple or Single Inheritance
+	Multiple Inheritance
+	Multilevel Inheritance
+	Hierarchial Inheritance
+	Hybrid Inheritance
+	

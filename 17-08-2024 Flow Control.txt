@@ -1,0 +1,111 @@
+Flow Control or Control Flow of Statements:
+	- Order of Execution of statements
+	- The Execution will begin at the main function
+	- Then it moves to the next executable statement
+	- Types of Flow Control
+		1.Sequencial Statements
+		2.Conditional Statements
+		3.Iteration or Looping Statements
+
+Sequencial Statements:
+	- Step by step execution of the statements
+	- All the executable statements gets executed only once
+	- Order of execution - Top down
+	- Ex: Arithmetic Operators
+
+Conditional Statements:
+	- Also known as Branching Statements or Relational Statements
+	- Depending upon the condition only one block gets executed(only once)
+	 and the remaining blocks getsskipped
+	- Order of Execution - Top down
+	Types:
+		1.if statement
+		2.if else statement
+		3.nested if else statement
+		4.if else if ladder statement
+		5.switch case statement
+		6.ternary statement
+
+if statement:
+ syntax:
+	if(condition)
+	{
+	True Block Statements;
+	}
+	- If the condition is true, then the true block statements gets executed only once
+	- If the condition is false, then the true block statements gets skipped and returns no output or
+	blank screen
+
+if else statement:
+syntax:
+	if(condition)
+	{
+	True Block statements;
+	}
+	else
+	{
+	False block statements;
+	}
+
+	- If the condition is True, then the true block statements gets executed and the false block statements
+	gets skipped
+	- If the condition is False, then the true block statements gets skipped and the false block statements
+	gets executed
+
+Note:
+	- if can come without else
+	- else can't come without if
+
+Assignment Programs:
+	1.Greatest of Two Numbers
+	2.Odd or Even
+	3.Positive or Negative
+	4.Major or Minor
+	5.Vowel or Not
+	6.Upper or Lower
+	7.Leap year or not
+
+Nested if else statement:
+
+syntax:
+	if(condition 1)
+	{
+	True Block Statements;
+		if(condition 2)
+		{
+		True Block Statements;
+		}
+		else
+		{
+		False Block Statements;
+			if(condition 3)
+			{
+			True Block Statements;
+			}
+			else
+			{
+			False Block Statements;
+			}
+		}
+	}
+	else
+	{
+	False Block Statements;
+		if(condition 4)
+		{
+		True Block Statements;
+		}
+		else
+		{
+		False Block Statements;
+		}
+	}
+
+- Condition within a condition
+
+Assignment:
+	1.Greatest of three numbers
+	2.Tour Plan
+	3.Leap year or century year or not a leap year
+	4.Voting Process
+	- 

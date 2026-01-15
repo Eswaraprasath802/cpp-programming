@@ -1,0 +1,81 @@
+OOPs:
+	- Object Oriented Programming Structure
+	- If the execution of the program is dependent on the object then it is called as Object Oriented
+	Programming Structure
+
+OOPs Concepts:
+	Class
+	Object
+	Inheritance
+	Polymorphism
+	Encapsulation (Data Hiding)
+
+Structure:
+	User defined data type
+	Only variable Declartion is Possible
+	Variable Initialization and function are not possible inside the structure
+	Variables that are declared inside the structure are known as Structure Variables
+	All the Structure Variables have their own and individual memory address
+	Structure Variables can be accessed only with the help of Structure Objects
+	A Structure can have more than one objects
+	Two ways of creating the objects
+		1.At the end of the structure
+		2.Inside the main block
+
+Class:
+	Class Consists of Class Members
+	Access Specifier of Class Public
+	Access Specifier of Class Members is Private
+	Variable Declaration is Possible
+	Variable initialization is possible but not directly
+	Variable initialization is possible with the help of methods(functions) and constructors.
+	Functions(methods) are possible inside the class.
+	Variables and methods inside the class are known as class members
+	All the Class Variables have their own and individual memory address
+	Class Members can be accessed only with the help of Class Objects
+	A Class can have more than one objects
+	Two ways of creating the objects
+		1.At the end of the class
+		2.Inside the main block
+
+Object:
+	Instance of a Class
+
+Encapsulation:
+	Protection of Datas
+	Protecting the Datas by Hiding from other classes
+	Types:
+		Access Specifier
+			Private	- Visible only within the block
+			Public	- Visible within the program
+		Access Modifier
+			Private	- Visible only within the block
+			Protected	- Visible to all its derived classes
+			Public	- Visible within the program
+
+//Introduction to OOPs
+#include<iostream.h>
+#include<conio.h>
+class Demo
+{
+char name[25];
+void getdata()
+{
+cout<<"\nEnter your Name :";
+cin>>name;
+}
+public:			//Access Modifier
+void display()
+{
+getdata();
+cout<<name<<"!!! Welcome to OOPs Concepts";
+}
+};
+void main()
+{
+clrscr();
+Demo d;
+d.display();
+getch();
+}
+

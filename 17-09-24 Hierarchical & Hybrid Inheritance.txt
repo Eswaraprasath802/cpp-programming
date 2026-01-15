@@ -1,0 +1,213 @@
+Inheritance:
+	Acquring the Properties of base class by the derived class
+
+Types:	- Based on Base Class
+	Simple or Single
+	Mutiple
+	Multilevel
+	Hierarchical
+	Hybrid
+
+Hierarchical Inheritance:
+	
+//Hierarchical Inheritance
+#include<iostream.h>
+#include<conio.h>
+class Internal
+{
+protected:
+float att,asg,dis,itm;
+public:
+Internal(float a, float b, float c, float d)
+{
+att=a;
+asg=b;
+dis=c;
+itm=d;
+}
+};
+class Theory1 : public Internal
+{
+protected:
+float tm1;
+public:
+Theory1(float a,float b,float c,float d,float e1) : Internal(a,b,c,d)
+{
+tm1=e1;
+}
+};
+class Result1 : public Theory1
+{
+public:
+Result1(float a,float b,float c,float d,float e1) : Theory1(a,b,c,d,e1)
+{
+}
+void display1()
+{
+tm1=tm1*0.6;
+float im1=((att+asg+dis+itm)/4.0)*0.4;
+int m1=tm1+im1;
+cout<<"\nMark 1 = "<<m1;
+}
+};
+class Theory2 : public Internal
+{
+protected:
+float tm2;
+public:
+Theory2(float a,float b,float c,float d,float e2) : Internal(a,b,c,d)
+{
+tm2=e2;
+}
+};
+class Result2 : public Theory2
+{
+public:
+Result2(float a,float b,float c,float d,float e2) : Theory2(a,b,c,d,e2)
+{
+}
+void display2()
+{
+tm2=tm2*0.6;
+float im2=((att+asg+dis+itm)/4.0)*0.4;
+int m2=tm2+im2;
+cout<<"\nMark 2 = "<<m2;
+}
+};
+void main()
+{
+clrscr();
+float a,b,c,d,e1,e2;
+cout<<"\nEnter the Attendance Mark : ";
+cin>>a;
+cout<<"\nEnter the Assignment Mark : ";
+cin>>b;
+cout<<"\nEnter the Discipline Mark : ";
+cin>>c;
+cout<<"\nEnter the Internal Test Mark : ";
+cin>>d;
+cout<<"\nEnter the Theory Mark1 : ";
+cin>>e1;
+cout<<"\nEnter the Theory Mark2 : ";
+cin>>e2;
+Result1 ob1(a,b,c,d,e1);
+ob1.display1();
+Result2 ob2(a,b,c,d,e2);
+ob2.display2();
+getch();
+}
+
+
+Hybrid Inheritance:
+	- Combination of more than one inheritance
+
+//Hybrid Inheritance
+#include<iostream.h>
+#include<conio.h>
+class Theory
+{
+protected:
+float tm;
+public:
+Theory(float a)
+{
+tm=a;
+}
+};
+class Theory_Mark : public Theory
+{
+public:
+Theory_Mark(float a) : Theory(a)
+{
+}
+void calculatetm()
+{
+tm=tm*0.6;
+}
+};
+class Attendance
+{
+protected:
+float att;
+public:
+Attendance(float b)
+{
+att=b;
+}
+};
+class Assignment
+{
+protected:
+float asg;
+public:
+Assignment(float c)
+{
+asg=c;
+}
+};
+class Discipline
+{
+protected:
+float dis;
+public:
+Discipline(float d)
+{
+dis=d;
+}
+};
+class InternalTest
+{
+protected:
+float itm;
+public:
+InternalTest(float e)
+{
+itm=e;
+}
+};
+class Internal :public Attendance,public Assignment,public Discipline,public InternalTest
+{
+protected:
+float im;
+public:
+Internal(float b,float c,float d,float e) : Attendance(b),Assignment(c),Discipline(d),InternalTest(e)
+{
+}
+void calculateim()
+{
+im=(att+asg+dis+itm)/4.0;
+im=im*0.4;
+}
+};
+class Result : public Theory_Mark,public Internal
+{
+public:
+Result(float a,float b,float c,float d,float e):Theory_Mark(a),Internal(b,c,d,e)
+{
+}
+void display()
+{
+calculatetm();
+calculateim();
+int m=tm+im;
+cout<<"\nMark = "<<m;
+}
+};
+void main()
+{
+clrscr();
+float a,b,c,d,e;
+cout<<"\nEnter the Theory Mark : ";
+cin>>a;
+cout<<"\nEnter the Attendance Mark : ";
+cin>>b;
+cout<<"\nEnter the Assignment Mark : ";
+cin>>c;
+cout<<"\nEnter the Discipline Mark : ";
+cin>>d;
+cout<<"\nEnter the Internal Test Mark : ";
+cin>>e;
+Result ob(a,b,c,d,e);
+ob.display();
+getch();
+}

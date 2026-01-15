@@ -1,0 +1,102 @@
+Constructor:
+	Building block of the Program
+	Should have same name as the class name
+	Constructor shaold always be public
+	Constructor is a Specialtype of function
+	It does not have the return value
+	The work of the Constructor is to Initialize the Class variables with the values from the main function
+	Constructor gets invoked automatically when the Object is created for the class
+	Types
+		Default or Empty Constructor
+		Parameterized or Value Added Constructor
+		Copy Constructor
+
+//Copy Constructor
+#include<iostream.h>
+#include<conio.h>
+class copy
+{
+int a,b;
+public:
+copy(int x,int y)
+{
+a=x;
+b=y;
+}
+void sum()
+{
+cout<<"\nMemory Address of a = "<<&a;
+cout<<"\nMemory Address of b = "<<&b;
+cout<<"\nThe Sum is : "<<a+b;
+}
+void mul()
+{
+cout<<"\nMemory Address of a = "<<&a;
+cout<<"\nMemory Address of b = "<<&b;
+cout<<"\nThe Product is : "<<a*b;
+}
+};
+void main()
+{
+clrscr();
+int x,y;
+cout<<"\nEnter two Values :\n";
+cin>>x>>y;
+copy obs(x,y);
+obs.sum();
+copy obm=obs;		//Copy Constructor
+obm.mul();
+getch();
+}
+
+
+Destructor:
+	- Destroying block of the Program
+	- Should have same name as the Class Name
+	- Destructor should always be public
+	- It is represented using tilde symbol (~)
+	- It clears the data from memory and releases the memory address
+	- It will be invoked automatically at the end of the program
+	- Destructor should always be empty
+
+//Copy Constructor
+#include<iostream.h>
+#include<conio.h>
+class copy
+{
+int a,b;
+public:
+copy(int x,int y)
+{
+a=x;
+b=y;
+}
+void sum()
+{
+cout<<"\nMemory Address of a = "<<&a;
+cout<<"\nMemory Address of b = "<<&b;
+cout<<"\nThe Sum is : "<<a+b;
+}
+~copy()
+{
+cout<<"\nDestructor Called";
+}
+void mul()
+{
+cout<<"\nMemory Address of a = "<<&a;
+cout<<"\nMemory Address of b = "<<&b;
+cout<<"\nThe Product is : "<<a*b;
+}
+};
+void main()
+{
+clrscr();
+int x,y;
+cout<<"\nEnter two Values :\n";
+cin>>x>>y;
+copy obs(x,y);
+obs.sum();
+copy obm=obs;		//Copy Constructor
+obm.mul();
+getch();
+}

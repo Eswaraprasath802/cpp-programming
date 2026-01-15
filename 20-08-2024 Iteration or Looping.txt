@@ -1,0 +1,100 @@
+//Program to Find whether the Given Character is Number of Upper Case or Lower case or others
+#include<iostream.h>
+#include<conio.h>
+void main()
+{
+char ch;
+int res;
+clrscr();
+cout<<"\nEnter any Character : ";
+cin>>ch;
+res=ch;
+cout<<"\nASCII Value of "<<ch<<" is : "<<res;
+if(res>=48 && res<=57)
+cout<<"\nNumber";
+else if(res>=65 && res<=90)
+cout<<"\nUpper Case";
+else if(res>=97 && res<=122)
+cout<<"\nLower Case";
+else
+cout<<"\nOthers";
+getch();
+}
+
+
+Control Flow:
+	Sequence
+	Conditional
+		if
+		if else
+		nested if else
+		if else if ladder
+		switch case
+		ternary
+	Iteration or Looping
+		Entry Controlled Loop
+			for loop
+			while loop
+		Exit Controlled Loop
+			do while loop
+
+Iteration or Looping:
+	A block of a program is isolated and made to execute repeatedly for the given condition
+	The loop will execute untill the condition is true or the first false condition occurs
+
+Looping Statements:
+	Initialization
+	Condition
+	Increment / Decrement
+
+If not Initialized - the control will not enter into the loop	- output will be blank screen or no output
+If condition is not performed - then there will be no end point	- output will be an indefinite loop
+If increment or decrement is not performed - then the value remains same	- output will be an indefinite loop
+
+
+Entry Controlled Loop			Exit Controlled Loop
+
+Condition will be checked for every iteration	Condition will be checked for every iteration at
+before entering into the loop			the end of the loop
+
+If the first condition itself is false, then it		If the first condition is false, then it returns only
+returns no output				one output(wrong output)
+
+It doesnot guarantee for the output		It guarantees for atleast one output
+
+Ex: for loop and while loop			Ex: do while loop
+
+for loop:
+
+syntax:
+	for(initialization;condition;increment / decrement)
+	{
+	True Block Statements;
+	}
+
+while loop:
+
+syntax:
+	initialization;
+	while(condition)
+	{
+	True Block Statements;
+	Increment / Decrement;
+	}
+
+do while loop:
+
+syntax:
+	initialization;
+	do
+	{
+	Statements; (Statement may be True or False)
+	increment / decrement;
+	}while(condition);
+
+Assignment:
+	Sum of the numbers between a range
+	Prime numbers in a range
+	Odd numbers in a range
+	Even Numbers in a range
+	

@@ -1,0 +1,100 @@
+Matrix Multiplication:
+	- Row of the First Matrix * Column of the Second Matrix
+	- The Column of the 1st Matrix and Row of the 2nd Matrix must be in same order
+	- Resultant Matrix will be of the order Row of the First Matrix and Column of the Second Matrix
+	- Three Loops Needed
+		1st Loop		Row		Row of the 1st Matrix
+		2nd Loop		Column		Column of the Second Matrix
+		3rd Loop		Operations		Columnof the 1st Matrix or Row
+						of the 2nd Matrix
+
+
+//Matrix Multiplication
+#include<iostream.h>
+#include<conio.h>
+#define max 5
+void main()
+{
+clrscr();
+int a[max][max],b[max][max],c[max][max],i,j,k,fr,fc,sr,sc;
+cout<<"\nEnter the Row of the First Matrix : ";
+cin>>fr;
+cout<<"\nEnter the Column of the First Matrix : ";
+cin>>fc;
+cout<<"\nEnter the Row of the Second Matrix : ";
+cin>>sr;
+cout<<"\nEnter the Column of the Second Matrix : ";
+cin>>sc;
+if(fr<=max && fc<=max && sr<=max && sc<=max)
+{
+if(fc==sr)
+{
+cout<<"\nEnter the Elements of the First Matrix :\n";
+for(i=0;i<fr;i++)
+{
+for(j=0;j<fc;j++)
+{
+cin>>a[i][j];
+}
+}
+cout<<"\nEnter the Elements of the Second Matrix :\n";
+for(i=0;i<sr;i++)
+{
+for(j=0;j<sc;j++)
+{
+cin>>b[i][j];
+}
+}
+//Performing Matrix Multiplication
+for(i=0;i<fr;i++)	//Row of the 1st Matrix
+{
+for(j=0;j<sc;j++)	//Column of the 2nd Matrix
+{
+c[i][j]=0;
+for(k=0;k<sr;k++)	//Column of the 1st Matrix or Row of the 2nd Matrix
+{
+c[i][j]=c[i][j]+a[i][k]*b[k][j];
+}
+}
+}
+//Displaying the Result
+cout<<"\nThe Product of Two Matrices are :\n";
+for(i=0;i<fr;i++)
+{
+for(j=0;j<sc;j++)
+{
+cout<<c[i][j]<<"\t";
+}
+cout<<"\n";
+}
+}
+else
+cout<<"\nInvalid Matrix Order for Multiplication";
+}
+else
+cout<<"\nInvalid Size....";
+getch();
+}
+
+
+String Functions:
+	Operations			Functions		Input Type		Output Type
+	String Length		strlen()		String		int
+	String Reverse		strrev()		String		String
+	String Copy		strcpy()		String,String	String
+	String Concatenation		strcat()		String,String	String
+	String Comparision		strcmp()		String,String	int
+
+String Copy:
+	- Replaces the content of the Left String with that of the Right String
+	- Left String	= Acceptor		- Need not be an empty string
+	- Right String	= Donar
+
+String Concatenation:
+	- Combines the Right String with the Left String from the First NULL position of the
+	Left String
+
+String Comparision:
+	- Takes place with the help of ASCII Value
+	- Follows the Logical AND Operator logic
+	- Both the Strings are same when the return value is 0 orelse not same

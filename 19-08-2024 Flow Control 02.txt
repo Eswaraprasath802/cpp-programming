@@ -1,0 +1,82 @@
+Flow Control
+	Sequence
+	Conditional
+	Iteration or Looping
+
+Conditional
+	if
+	if else
+	nested if else
+	if else if ladder
+	switch case
+	ternary
+
+Ternary Statement:
+	- Neither a Statement nor an Operator
+	- Symbol ? :	(?-Ternary Operator	:-Delimiter)
+syntax:
+	(condition)?True Statement : False Statement;
+Assignments:
+	Odd or Even
+	Positive or Negative
+	Major or Minor
+	Upper or Lower
+	Vowel or Not
+	Leap year or not
+
+if else if ladder:
+syntax:
+	if(condition 1)
+	{
+	True Block Statements;
+	}
+	else if(condition 2)
+	{
+	True Block Statements;
+	}
+	else if(condition 3)
+	{
+	True Block Statements;
+	}
+	.
+	.
+	.
+	else if(condition n)
+	{
+	True Block Statements;
+	}
+	else
+	{
+	False Block Statements;
+	}
+
+Assignments:
+	Greatest of 4 Numbers
+	Vowel or not
+	Upper Case or Lower Case or Others
+	
+Switch Case:
+	syntax:
+		switch(case)
+		{
+		case 1:
+		Statements;
+		break;
+		case 2:
+		Statements;
+		break;
+		.
+		.
+		.
+		.
+		case n:
+		Statements;
+		break;
+		default:
+		Statements;
+		}
+
+Assignments:
+	Simple Calculator (int / char)
+	Hostel Menu
+	Vowel or Not
